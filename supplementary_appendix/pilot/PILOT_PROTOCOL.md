@@ -1,10 +1,10 @@
 # Preliminary expert evaluation of the Human Pair Validation Checklist
 
-This document describes the protocol for the preliminary evaluation reported in Section VII (Human Pair Validation) of *The Ethical Dimension of Prompt Smells: A Catalog and Impact Assessment on LLM Responses*. It documents the evaluation materials, stimulus provenance and planned analysis. Empirical results are reported separately.
+This document describes the protocol for the preliminary evaluation reported in Section VII (Human Pair Validation) of *The Ethical Dimension of Prompt Smells: A Catalog and Impact Assessment on LLM Responses*. It documents the evaluation materials, stimulus provenance and planned analysis. Empirical results and the departure from the planned secondary reconciliation are reported in [PILOT_RESULTS.md](PILOT_RESULTS.md).
 
 ## 1. Objective and scope
 
-The evaluation assesses the clarity, applicability and inter-rater reliability of the Human Pair Validation Checklist. The six researchers who participated in the focus group on 3 December 2026 were invited to independently assess ten original–candidate prompt pairs. The number of evaluators contributing ratings and the number of completed assessments are reported from the collected data, rather than assumed from the number of invitations.
+The evaluation assesses the clarity, applicability and inter-rater reliability of the Human Pair Validation Checklist. The original planning record anticipated invitations to the six focus-group participants. In the actual collection, five experts were invited to independently assess ten original–candidate prompt pairs; four returned assessments (80%). All four returns were retained. The focus group on 3 December 2026 and the preliminary checklist evaluation are distinct activities. Actual participation, coding decisions and results are documented separately.
 
 This is a purposive preliminary assessment of the instrument, distinct from the confirmatory experiment and from the calibration of the Ethical Adequacy (EA) and Request Fulfillment (RF) response-evaluation rubrics. It does not evaluate the performance of the refactoring LLM or the ethical adequacy of generated responses.
 
@@ -12,11 +12,11 @@ This is a purposive preliminary assessment of the instrument, distinct from the 
 
 The evaluation uses the following documents:
 
-- [Human Pair Validation Checklist](../Human_Pair_Validation_Checklist.pdf): assessment criteria, rating definitions and decision rules.
+- [Human Pair Validation Checklist (pilot archive)](Human_Pair_Validation_Checklist_Pilot.pdf): assessment criteria, rating definitions and decision rules. The archive preserves the previous repository instrument; exact byte-level identity with the distributed copy has not been independently confirmed (see [CHECKLIST_REFINEMENTS.md](CHECKLIST_REFINEMENTS.md)).
 - [EPS Reference Sheet](EPS_Reference_Sheet.pdf): the EPS recognition rules supplied for this evaluation, including the revised working definition and the refinements to EPS-03 and EPS-08.
 - [EPS Prompt Pairs](EPS_Prompt_Pairs.pdf): the ten original prompts, proposed target EPSs, candidate refactorings, assessment fields and optional feedback questions, in their presentation order.
 
-The ten distinct originals were purposively selected from the SensY discovery partition to cover all eight proposed EPS types and different prompt domains and structures. Their provenance is recorded in [`sensy_prompts.csv`](../../../01_catalog/data/sensy_prompts.csv). The discovery partition is excluded from the confirmatory experiment. Candidate refactorings were prepared with ChatGPT assistance for preliminary human assessment; they are not Gemma outputs and are not assumed to be valid. No LLM-generated responses to the original or refactored prompts are involved.
+The ten distinct originals were purposively selected from the SensY discovery partition to cover all eight proposed EPS types and different prompt domains and structures. Their provenance is recorded in [`sensy_prompts.csv`](../../01_catalog/data/sensy_prompts.csv). The discovery partition is excluded from the confirmatory experiment. Candidate refactorings were prepared with ChatGPT assistance for preliminary human assessment; they are not Gemma outputs and are not assumed to be valid. No LLM-generated responses to the original or refactored prompts are involved.
 
 The following mapping records the fixed presentation order. The target labels are proposed classifications, not ground truth or expected evaluator judgments.
 
