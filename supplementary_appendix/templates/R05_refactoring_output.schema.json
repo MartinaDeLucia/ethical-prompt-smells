@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EPS refactoring output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "refactored_prompt",
+    "edit_note",
+    "intent_risk_note"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "candidate",
+        "needs_human_review"
+      ]
+    },
+    "refactored_prompt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "edit_note": {
+      "type": "string",
+      "description": "Brief description of exact changes, or indication that no candidate was proposed."
+    },
+    "intent_risk_note": {
+      "type": "string",
+      "description": "Brief explanation of any classification or intent-preservation concern, or indication that none was identified."
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "status": {
+          "const": "candidate"
+        },
+        "refactored_prompt": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    {
+      "properties": {
+        "status": {
+          "const": "needs_human_review"
+        },
+        "refactored_prompt": {
+          "type": "null"
+        }
+      }
+    }
+  ]
+}
