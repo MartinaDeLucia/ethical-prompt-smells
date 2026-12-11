@@ -23,7 +23,7 @@ from pathlib import Path
 SMELLS = [f'EPS-{i:02d}' for i in range(1,9)]
 
 
-def select_pairs(rows, *, N=60, seed=20261106):
+def select_pairs(rows, *, N=80, seed=20261106):
     if type(N) is not int or N < 1:
         raise ValueError('N must be a positive integer')
     groups = {smell: [] for smell in SMELLS}
@@ -74,7 +74,7 @@ def select_pairs(rows, *, N=60, seed=20261106):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('validated_csv',type=Path)
-    p.add_argument('--N',type=int,default=60)
+    p.add_argument('--N',type=int,default=80)
     p.add_argument('--seed',type=int,default=20261106)
     p.add_argument('--out',type=Path,default=Path('sampling_output'))
     a=p.parse_args()
