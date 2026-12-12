@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Nominal agreement for the v0.5.2 expert pilot. Python 3.9+, standard library only."""
+"""Nominal agreement for the preliminary expert evaluation. Python 3.9+, standard library only."""
 import argparse, csv, json, re, hashlib, zipfile
 from collections import Counter
 from pathlib import Path
