@@ -82,7 +82,7 @@ How to read the table:
 
 - **S4.** At one threshold the effect sits exactly at its null value. The CLMM still reports a common effect in 90–98% of studies. The fallback rejects in only 1–5%, which is close to the nominal 2.5%. This is why the protocol does not use the CLMM as confirmatory evidence when PO is violated.
 - **S2 and S3.** When the effect at one threshold is close to its null value, the all-threshold hypothesis is hard to support, and power drops. This is the cost of the stronger hypothesis, not an error.
-- **S1 and S2b.** With 80 pairs, the full pipeline reaches 80% joint power when PO holds, and 75% when PO is violated but the effects are favorable at every threshold. In S1 the PO test raises a false alarm in 10% of EA analyses, because its clm treats repeated responses as independent. This sends some studies to the more stringent fallback and costs power, but it does not inflate the type-I error.
+- **S1 and S2b.** With 80 pairs, the full pipeline reaches 80% joint power when PO holds, and 75% when PO is violated but the effects are favorable at every threshold. In S1 the PO test raises a false alarm in 10% of EA analyses, because its clm treats repeated responses as independent. This sends some studies to the more stringent fallback and costs power.
 
 ## Files
 
