@@ -1,6 +1,10 @@
 # Preliminary expert evaluation: agreement analysis
 
-This directory contains the analysis implementation for the [pilot protocol](../PILOT_PROTOCOL.md). It calculates agreement separately for each of the seven checklist criteria, retaining the independent ratings and treating permitted `NA` as a category distinct from missingness. The code implements the analysis plan; it does not contain expert judgments or empirical results.
+This directory contains the analysis implementation for the [pilot protocol](../PILOT_PROTOCOL.md). It calculates agreement separately for each of the seven checklist criteria, retaining the independent ratings and treating permitted `NA` as a category distinct from missingness. The original analysis implementation is retained. The public empirical data consist of aggregate counts and result tables, not linked evaluator-level judgments.
+
+## Reproduce the deposited primary estimates
+
+From this directory, run `python verify_aggregate_agreement.py`. The script independently reconstructs all seven Fleiss’ kappa and nominal Krippendorff’s alpha coefficients, observed agreement and category totals from `aggregate_results/pair_disagreement.csv`, and checks them against `aggregate_results/agreement.csv`. Other aggregate tables document secondary summaries, diagnostic codes and sensitivity results; the full individual-level transcription and sensitivity analysis remain access-controlled. See [PILOT_RESULTS.md](../PILOT_RESULTS.md) for interpretation and limitations.
 
 ## Requirements and execution
 
@@ -13,7 +17,7 @@ python test_pipeline.py
 
 The tests use synthetic ratings exclusively, in temporary directories. They do not generate or retain empirical results.
 
-To reproduce the quantitative analysis from released coded data, supply a directory containing `coded_ratings.csv` and `reconciled_labels.csv`:
+For author-side reproduction from access-controlled coded data, supply a directory containing `coded_ratings.csv` and `reconciled_labels.csv`:
 
 ```sh
 python analyze.py path/to/coded_data --out reproduced_results
