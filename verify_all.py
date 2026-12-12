@@ -13,5 +13,6 @@ if __name__ == '__main__':
     run('verify_sha256.py')
     run('01_catalog/scripts/reproduce.py')
     run('-m','unittest','discover','-s','tests','-p','test_*.py','-v')
-    run('supplementary_appendix/human_pair_validation/pilot/analysis/test_pipeline.py')
-    print('\nAvailable Python Stage-1 checks PASSED. Power CSV checks do not rerun R simulations; pilot analysis tests use synthetic ratings only. No confirmatory CLMM is fitted.')
+    run('supplementary_appendix/pilot/analysis/test_pipeline.py')
+    run('supplementary_appendix/pilot/analysis/verify_aggregate_agreement.py')
+    print('\nAvailable Python Stage-1 checks PASSED. Power CSV checks do not rerun R simulations; primary pilot agreement is reproduced from aggregate counts. No confirmatory CLMM is fitted.')
